@@ -13,7 +13,7 @@ export default function RevenueChart() {
           <XAxis dataKey="month" stroke="#8b93ad" tick={{ fontSize: 12 }} />
           <YAxis stroke="#8b93ad" tick={{ fontSize: 12 }} />
           <Tooltip cursor={{ fill: 'rgba(79,70,229,0.1)' }} />
-          <Bar dataKey="amount" fill="#4f46e5" radius={[4, 4, 0, 0]} />
+          <Bar dataKey="revenue" fill="#4f46e5" radius={[4, 4, 0, 0]} />
         </BarChart>
       </ResponsiveContainer>
     </div>
